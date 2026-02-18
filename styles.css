@@ -1,0 +1,323 @@
+* {
+  box-sizing: border-box;
+}
+
+
+.title {
+position: absolute;
+top: 270px;
+left: 60px;
+
+width: 204px;
+height: 65px;
+color: #9C1E1E;
+
+text-align: center;
+font-family: DynaPuff;
+font-size: 25px;
+font-style: normal;
+font-weight: 500;
+
+line-height: normal;
+z-index: 10;
+}
+
+#toast {
+position: absolute;
+bottom: 1px;
+width: 257px;
+height: 208px;
+aspect-ratio: 236/191;
+background: url("assets/bread.png");
+z-index: 1;
+}
+
+
+#knife {
+position: absolute;
+top: 480px;
+left: 360px;
+width: 238.666px;
+height: 226.002px;
+aspect-ratio: 113/107;
+border-radius: 23px;
+background: url("assets/knife.png");
+}
+
+#mango {
+position: absolute;
+top: 290px;
+left: 65px;
+width: 191px;
+height: 126px;
+aspect-ratio: 144/95;
+background: url("assets/mango.png");
+z-index: 3;
+}
+
+#specialNote {
+position: absolute;
+top: 230px;
+left: 307px;
+  width: 178px;
+height: 72px;
+  color: #000;
+text-align: center;
+font-family: DynaPuff;
+font-size: 15px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+z-index: 3;
+}
+
+#cookies {
+position: absolute;
+top: 10px;
+left: 220px;
+width: 354px;
+height: 211px;
+transform: rotate(30deg);
+aspect-ratio: 151/90;
+
+border-radius: 28px;
+background: url("assets/cookies.png");
+}
+
+#photo {
+position: absolute;
+bottom: 110px;
+width: 519px;
+height: 623px;
+aspect-ratio: 514/617;
+background: url("assets/photo.png");
+}
+
+#cookbook {
+  position: absolute;
+  top: 110px;
+  left: -60px;
+
+  width: 656px;
+  height: 391px;
+  aspect-ratio: 151/90;
+  background: url("assets/book.png");
+  z-index: 2;
+
+}
+
+body {
+  margin: 0;
+  width: 100vw;
+  height: 100vh;
+  background-image: url("assets/table.png");
+  user-select: none;
+  -webkit-app-region: drag;
+}
+
+.app {
+  padding: 16px;
+}
+
+button,
+input,
+textarea,
+select {
+  -webkit-app-region: no-drag;
+  cursor: pointer;
+}
+
+.screen {
+  display: none;
+}
+
+.screen.active {
+  display: block;
+}
+
+.nav-btn {
+  -webkit-app-region: no-drag;
+  cursor: pointer;
+}
+
+#icon1 {
+  position: absolute;
+  top: 143px;
+  left: 83px;
+ width: 30px;
+height: 33px;
+aspect-ratio: 10/11;
+z-index: 20;
+}
+#icon2 {
+  position: absolute;
+  top: 148px;
+  left: 133px;
+  width: 24px;
+height: 31px;
+aspect-ratio: 24/31;
+  z-index: 20;
+
+}
+#icon3 {
+  position: absolute;
+  top: 143px;
+  left: 173px;
+width: 38px;
+height: 36px;
+aspect-ratio: 19/18;
+  z-index: 20;
+
+}
+
+
+#currentDate {
+  position: absolute;
+  top: 217px;
+  left: 305px;
+color: #000;
+text-align: center;
+font-family: DynaPuff;
+font-size: 17px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+  z-index: 20;
+}
+
+#layla1 {
+  position: absolute;
+  top: 250px;
+  left: 300px;
+  width: 214px;
+height: 189px;
+aspect-ratio: 77/68;
+background-image: url("assets/layla1.png");
+  z-index: 20;
+}
+
+
+.task-container {
+  position: absolute;
+  top: 170px;
+  left: 60px;
+  width: 200px;
+  margin-top: 20px;
+  z-index: 20;
+}
+
+.task-input {
+  display: flex;
+  gap: 5px;
+  z-index: 20;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 6px;
+  z-index: 20;
+}
+
+#addTaskBtn {
+  padding: 6px 10px;
+  cursor: pointer;
+  z-index: 20;
+}
+
+#taskList {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+  z-index: 20;
+}
+
+#taskList li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.remove-btn {
+  margin-left: auto;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  color: red;
+}
+
+.remove-btn:hover {
+  opacity: 0.7;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+  z-index: 20;
+}
+
+
+#wordleGame {
+  text-align: center;
+  margin-top: 20px;
+  z-index: 20;
+}
+
+#wordleBoard {
+  position: relative;
+  top: 100px;
+  left: 110px;
+  display: grid;
+  grid-template-rows: repeat(6, 1fr);
+  gap: 4px;
+  width: 180px;
+  margin: 10px auto;
+  z-index: 20;
+}
+
+.wordle-row {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 4px;
+    z-index: 20;
+}
+
+.wordle-tile {
+  aspect-ratio: 1 / 1; 
+  border: 2px solid #3a3a3c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 14px;
+  text-transform: uppercase;
+  z-index: 20;
+}
+
+#wordleTitle {
+  position: relative;
+  top: 170px;
+  right: 130px;
+  font-family: DynaPuff;
+  font-size: 20px;
+  z-index: 20;
+}
+
+#wordleScore {
+  position: relative;
+  top: 170px;
+  right: 130px;
+  margin-top: 10px;
+  font-size: 16px;
+  z-index: 20;
+}
+
+.green { background: #538d4e; border: none; }
+.yellow { background: #b59f3b; border: none; }
+.gray { background: #3a3a3c; border: none; }
+
+
+.hidden {
+  display: none;
+}

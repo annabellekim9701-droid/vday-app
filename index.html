@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Cook Book App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="app">
+        <div class="title">Made with Love</div>
+        <p id="specialNote">This app is dedicated to my partner in life. 
+           If you ever find yourself missing me or if you just need a little place to store
+           your tasks for the day, this “cook book” will serve as a little reminder.</p>
+            <div id="cookbook"></div>
+            <div id="photo"></div>
+            <div id="cookies"></div>
+            <div id="toast"></div>
+            <div id="knife"></div>
+            <div id="mango"></div>
+            <div class="icons">
+            <div id="currentDate" class="hidden"></div>
+            <div id="layla1" class="hidden"></div>
+
+<div class="task-container hidden" id="taskContainer">
+  <h2>Tasks For the Day</h2>
+
+  <div class="task-input">
+    <input type="text" id="taskInput" placeholder="Add a new task..." />
+    <button id="addTaskBtn">Add</button>
+  </div>
+
+  <ul id="taskList"></ul>
+</div>
+
+    
+  <img src="assets/icon1.png"
+   id="icon1" class="nav-btn" 
+   title="Home"
+   data-screen="screen1">
+
+  <img src="assets/icon2.png" 
+  id="icon2" class="nav-btn"
+  title="Tasks for the Day" 
+  data-screen="screen2">
+
+  <img src="assets/icon3.png" 
+  id="icon3" class="nav-btn" 
+  title="Infinite Wordle"
+  data-screen="screen3">
+</div>
+<div id="screen1" class="screen active"></div>
+<div id="screen2" class="screen"></div>
+<div id="screen3" class="screen">
+  <div id="wordleGame">
+    <h2 id="wordleTitle">Infinite Wordle</h2>
+    <div id="wordleScore">Score: 0</div>
+    <div id="wordleBoard"></div>
+    <div id="wordleMessage"></div>
+    <button id="newWordleGame">New Game</button>
+  </div>
+</div>        </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
